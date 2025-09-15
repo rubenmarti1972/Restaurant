@@ -1,0 +1,12 @@
+<h2>Interactive Menu</h2>
+<ul>
+  <li *ngFor="let item of menuItems">
+    <span>{{ item.name }} - ${{ item.price }}</span>
+    <button (click)="addToCart(item)">Add to Cart</button>
+  </li>
+</ul>
+<div class="order-summary">
+  <h3>Order Summary</h3>
+  <p>Total: ${{ total }}</p>
+  <button (click)="placeOrder()">Place Order</button>
+</div>

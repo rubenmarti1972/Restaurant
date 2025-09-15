@@ -1,0 +1,10 @@
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 22px; background: #0f1115; color: #e6e8ec; border-bottom: 1px solid #1a1d24;
+}
+.brand { font-weight: 700; letter-spacing: .5px; text-decoration: none; color: inherit; }
+.menu a { color: #cfd3da; text-decoration: none; margin-left: 18px; }
+.menu a:hover { color: #fff; }
+.badge { background: #2b74ff; color:#fff; padding: 2px 8px; border-radius: 999px; margin-left: 6px; font-size: 12px; }
+.container { max-width: 1100px; margin: 22px auto; padding: 0 16px; }

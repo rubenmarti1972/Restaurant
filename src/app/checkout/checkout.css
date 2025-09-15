@@ -1,0 +1,5 @@
+.title { font-size: 28px; margin-bottom: 16px; color:#e6e8ec; }
+.box { background:#12151c; border:1px solid #1a1d24; border-radius:16px; padding:18px; color:#cfd3da; }
+.btn-primary, .btn-muted { display:inline-block; margin-right:8px; margin-top:10px; text-decoration:none; }
+.btn-primary { padding:10px 12px; border-radius:12px; background:#2b74ff; color:#fff; }
+.btn-muted { padding:10px 12px; border-radius:12px; background:#1b2230; color:#cfd3da; border:1px solid #223049; }

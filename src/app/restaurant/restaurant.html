@@ -1,0 +1,44 @@
+<div class="topbar">
+  <div class="tabs">
+    <button *ngFor="let t of tabs"
+            [class.active]="activeTab()===t.id"
+            (click)="activeTab.set(t.id)">{{ t.label }}</button>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar">
+    <ul>
+      <li *ngFor="let c of categories"
+          [class.active]="selectedCategory()===c.id"
+          (click)="selectCategory(c.id)">
+        {{ c.name }}
+      </li>
+    </ul>
+  </aside>
+
+  <section class="list">
+    <div class="list-item"
+         *ngFor="let d of filtered()"
+         [class.active]="selected()?.id===d.id"
+         (click)="selectDish(d)">
+      <img [src]="d.image" [alt]="d.name">
+      <div class="li-main">
+        <div class="li-title">{{ d.name }}</div>
+        <div class="li-price">{{ d.price | currency:'EUR' }}</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail" *ngIf="selected() as sel">
+    <div class="detail-header">
+      <h2>{{ sel.name }}</h2>
+      <div class="d-price">{{ sel.price | currency:'EUR' }}</div>
+    </div>
+    <p class="desc">{{ sel.description }}</p>
+    <img class="hero" [src]="sel.image" [alt]="sel.name">
+    <div class="actions">
+      <button class="btn primary" (click)="addSelected()">Añadir al carrito</button>
+    </div>
+  </section>
+</div>

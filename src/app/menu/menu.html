@@ -1,0 +1,18 @@
+<h1 class="title">Menú</h1>
+
+<section class="grid">
+  <article class="card" *ngFor="let i of items">
+    <img [src]="i.image" [alt]="i.name" />
+    <div class="card-body">
+      <div class="row-top">
+        <h3>{{ i.name }}</h3>
+        <span class="price">{{ i.price | currency:'USD' }}</span>
+      </div>
+      <p class="desc">{{ i.description }}</p>
+      <div class="row-bottom">
+        <span class="chip">{{ i.category }}</span>
+        <button class="btn" (click)="add(i)">Agregar</button>
+      </div>
+    </div>
+  </article>
+</section>

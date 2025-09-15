@@ -1,0 +1,17 @@
+<h1 class="title">Checkout</h1>
+
+<div class="box">
+  <div *ngIf="!placed; else done">
+    <p>Confirma tu pedido por <strong>{{ (cart.total() | currency:'USD') }}</strong>.</p>
+    <button class="btn-primary" [disabled]="placing" (click)="placeOrder()">
+      {{ placing ? 'Procesando…' : 'Confirmar pedido' }}
+    </button>
+    <a class="btn-muted" routerLink="/cart">Volver al carrito</a>
+  </div>
+
+  <ng-template #done>
+    <h2>¡Pedido confirmado!</h2>
+    <p>ID de orden: <strong>{{ orderId }}</strong></p>
+    <a class="btn-primary" routerLink="/">Volver al menú</a>
+  </ng-template>
+</div>

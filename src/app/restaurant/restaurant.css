@@ -1,0 +1,41 @@
+:root {
+  --bg:#f3f4f6; --panel:#ffffff; --ink:#222; --muted:#6b7280; --line:#e5e7eb;
+  --accent:#e63946; --pill:#374151; --pill-ink:#fff;
+}
+.page { background: var(--bg); }
+.topbar { background: linear-gradient(#f7f7f7,#ececec); border-bottom:1px solid var(--line); padding:10px 16px; }
+.tabs { display:flex; gap:10px; }
+.tabs button {
+  border:0; background:#d1d5db; color:#111; padding:8px 14px; border-radius:10px; cursor:pointer; font-weight:600;
+}
+.tabs button.active { background:var(--pill); color:var(--pill-ink); }
+
+.layout { display:grid; grid-template-columns: 220px 360px 1fr; gap:12px; padding:12px; height: calc(100vh - 70px); }
+.sidebar { background:var(--panel); border-right:1px solid var(--line); border-radius:8px; overflow:auto; }
+.sidebar ul{ list-style:none; margin:0; padding:6px; }
+.sidebar li { padding:12px 10px; border-radius:8px; cursor:pointer; color:#111; }
+.sidebar li:hover { background:#f3f4f6; }
+.sidebar li.active { background:#e5e7eb; font-weight:700; }
+
+.list { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:auto; }
+.list-item { display:grid; grid-template-columns: 56px 1fr; gap:10px; align-items:center; padding:10px; border-bottom:1px solid var(--line); cursor:pointer; }
+.list-item:last-child{ border-bottom:0; }
+.list-item img{ width:56px; height:56px; object-fit:cover; border-radius:6px; }
+.li-main{ display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.li-title{ font-weight:600; color:var(--ink); }
+.li-price{ color:#111; font-weight:700; }
+.list-item.active{ background:#f8fafc; }
+
+.detail { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px; overflow:auto; }
+.detail-header { display:flex; justify-content:space-between; align-items:center; }
+.detail h2{ margin:0; color:var(--ink); }
+.d-price{ font-size:18px; font-weight:800; color:#111; }
+.desc{ color:var(--muted); }
+.hero{ width:100%; height:360px; object-fit:cover; border-radius:8px; border:1px solid var(--line); }
+.actions{ display:flex; justify-content:flex-end; margin-top:12px; }
+.btn{ padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:#f3f4f6; cursor:pointer; }
+.btn.primary{ background:var(--accent); color:white; border-color:var(--accent); }
+@media (max-width: 1100px){
+  .layout{ grid-template-columns: 200px 1fr; }
+  .detail{ grid-column: 1 / -1; }
+}

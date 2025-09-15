@@ -1,0 +1,10 @@
+<header class="nav">
+  <a routerLink="/" class="brand">restō</a>
+  <nav class="menu">
+    <a routerLink="/">Menú</a>
+    <a routerLink="/cart">Carrito <span class="badge">{{ cart.count() }}</span></a>
+  </nav>
+</header>
+<main class="container">
+  <router-outlet />
+</main>
