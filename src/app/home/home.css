@@ -1,0 +1,96 @@
+/* === Paleta 60–30–10 (local al componente; si prefieres, mueve a styles.css) === */
+:root{
+  /* 10% – acento (botones/CTAs) */
+  --brand: #F5B700;
+  --on-brand: #111111;       /* texto sobre brand */
+
+  /* 60% – fondo/surface */
+  --surface: #FFFDF2;
+
+  /* 30% – texto/base */
+  --neutral: #1E1E1E;
+
+  /* soporte y líneas */
+  --line: #E5E5E5;
+}
+
+/* === Base local del hero === */
+.hero{
+  min-height: calc(100svh - 120px);
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background: var(--surface);
+  color: var(--neutral);
+}
+.logo-wrap{ text-align: center; }
+
+/* Logo grande y responsive (NO hay estilos inline que lo limiten) */
+.hero .brand-logo{
+  width: clamp(260px, 40vw, 460px) !important; /* grande en desktop, bien en móvil */
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid var(--line);
+  display: block;
+  margin: 12px auto;
+  background: #fff;
+}
+
+/* Títulos y tagline */
+.brand{
+  font-size: clamp(28px, 4vw, 44px);
+  margin: 10px 0 0;
+  color: var(--neutral);
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+.tagline{
+  margin-top: 6px;
+  color: #555;
+}
+
+/* Acciones / botones */
+.actions{
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.pill{
+  padding: 12px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--brand);
+  background: var(--brand);
+  color: var(--on-brand);
+  font-weight: 700;
+  transition: filter .15s ease, transform .05s ease;
+}
+.pill:hover{ filter: brightness(1.05); }
+.pill:active{ transform: translateY(1px); }
+.pill:focus-visible{
+  outline: 2px solid var(--neutral);
+  outline-offset: 2px;
+}
+
+
+/* --- FIX del logo: cuadrado grande, sin "pastilla" --- */
+section.hero .logo-wrap > .brand-logo{
+  width: clamp(280px, 42vw, 520px) !important; /* grande en desktop, bien en móvil */
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;              /* fuerza cuadrado */
+  max-height: none !important;
+  object-fit: cover !important;
+  border-radius: 18px !important;              /* quita el redondeo extremo */
+  border: 3px solid var(--line, #E5E5E5);
+  display: block;
+  margin: 12px auto;
+  background: #fff;
+}
+
+/* Si existe algo como ".logo img { ... }" que te pisa el tamaño, neutralízalo PARA el logo */
+.logo img.brand-logo{ 
+  max-height: none !important; 
+  border-radius: 18px !important; 
+}

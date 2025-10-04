@@ -1,0 +1,18 @@
+<section class="admin">
+  <aside class="sidebar">
+    <div class="brand">Don Cachapa · Admin</div>
+    <nav class="nav">
+      <a routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Tablero</a>
+      <a routerLink="/admin/inventario" routerLinkActive="active">Inventario</a>
+      <a routerLink="/admin/proveedores" routerLinkActive="active">Proveedores</a>
+      <a routerLink="/admin/ordenes" routerLinkActive="active">Órdenes</a>
+      <a routerLink="/admin/reportes" routerLinkActive="active">Reportes</a>
+      <a routerLink="/admin/config" routerLinkActive="active">Configuración</a>
+    </nav>
+    <button class="btn ghost" (click)="logout()" routerLink="/admin/login">Cerrar sesión</button>
+    <a class="back" routerLink="/">← Volver al sitio</a>
+  </aside>
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</section>

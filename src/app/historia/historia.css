@@ -1,0 +1,111 @@
+/* ===== Paleta (usa variables globales si ya las tienes; aquí van con fallback) ===== */
+:root{
+  --brand:    var(--brand, #E8D214);   /* maíz (10%) */
+  --brand-ink:var(--brand-ink, #1F2937);
+  --headline: var(--headline, #70206F);/* morado titulares */
+  --surface:  var(--surface, #FFF7D6); /* fondo (60%) */
+  --ink:      var(--ink, #1F2937);     /* texto (30%) */
+  --line:     var(--line, #E9E2B8);
+}
+
+/* ===== Layout ===== */
+.historia{
+  background: var(--surface);
+  color: var(--ink);
+  padding: clamp(20px, 4vw, 56px) 16px 40px;
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+
+.hdr{
+  text-align: center;
+  max-width: 900px;
+}
+.eyebrow{
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-weight: 800;
+  font-size: .85rem;
+  color: color-mix(in oklab, var(--ink) 60%, transparent);
+  margin: 0 0 6px;
+}
+.hdr h1{
+  margin: 0 0 10px;
+  font-size: clamp(28px, 5.5vw, 52px);
+  line-height: 1.06;
+  font-weight: 900;
+  color: var(--headline);
+}
+.ornament{
+  height: 6px;
+  width: 160px;
+  margin: 8px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--brand), color-mix(in oklab, var(--brand) 60%, var(--headline) 40%));
+}
+
+/* ===== Tarjeta de lectura ===== */
+.story-card{
+  max-width: 900px;
+  background: #fff9e6; /* tono papel suave */
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(18px, 3.2vw, 28px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+.story-card p{
+  margin: 0;
+  font-size: clamp(16px, 2.2vw, 19px);
+  line-height: 1.75;
+  text-wrap: pretty;
+  hyphens: auto;
+}
+
+/* Letra capitular (se desactiva en móviles muy pequeños) */
+.lede::first-letter{
+  float: left;
+  font-size: clamp(36px, 7vw, 68px);
+  line-height: .9;
+  font-weight: 900;
+  color: var(--headline);
+  margin-right: .18em;
+  margin-top: .08em;
+}
+@media (max-width: 420px){
+  .lede::first-letter{
+    float: none; margin: 0; font-size: inherit; font-weight: inherit; color: inherit;
+  }
+}
+
+/* ===== Botones ===== */
+.cta{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 8px;
+}
+.btn{
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: filter .15s ease, transform .05s ease;
+}
+.btn.brand{
+  background: var(--brand);
+  color: var(--brand-ink);
+  border-color: var(--brand);
+}
+.btn.ghost{
+  background: transparent;
+  color: var(--headline);
+  border-color: color-mix(in oklab, var(--headline) 65%, var(--brand) 35%);
+}
+.btn:hover{ filter: brightness(1.05); }
+.btn:active{ transform: translateY(1px); }
+.btn:focus-visible{ outline: 2px solid var(--headline); outline-offset: 2px; }

@@ -1,0 +1,11 @@
+<div class="chatbot-container">
+  <div class="messages">
+    <div *ngFor="let message of messages" class="message" [class.user-message]="message.isUser">
+      <span>{{ message.text }}</span>
+    </div>
+  </div>
+  <div class="input-area">
+    <input type="text" [(ngModel)]="userInput" (keyup.enter)="sendMessage()" placeholder="Type your message...">
+    <button (click)="sendMessage()">Send</button>
+  </div>
+</div>

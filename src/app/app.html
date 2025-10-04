@@ -1,0 +1,19 @@
+<header class="dc-nav">
+  <button class="back" (click)="goBack()" aria-label="Volver">←</button>
+  <a routerLink="/" class="brand">
+    <img src="/assets/don-cachapa-logo.png" alt="Don Cachapa" onerror="this.style.display='none'">
+  </a>
+  <a routerLink="/cart" class="cart">Carrito <span class="badge">{{ cart.count() }}</span></a>
+</header>
+
+<main class="container">
+  <router-outlet />
+</main>
+
+<nav class="dc-bottom">
+  <a routerLink="/" routerLinkActive="active" aria-label="Inicio">Inicio</a>
+  <a routerLink="/menu" routerLinkActive="active" aria-label="Menú">Menú</a>
+  <a routerLink="/pedidos" routerLinkActive="active" aria-label="Pedidos">Pedidos</a>
+  <a routerLink="/historia" routerLinkActive="active" aria-label="Historia">Historia</a>
+  <a routerLink="/cart" routerLinkActive="active" aria-label="Carrito">Carrito</a>
+</nav>

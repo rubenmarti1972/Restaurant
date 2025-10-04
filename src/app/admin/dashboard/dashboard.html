@@ -1,0 +1,8 @@
+<h1>Tablero</h1>
+<div class="cards">
+  <div class="card"><h3>Ítems</h3><div class="num">{{ totalItems() }}</div></div>
+  <div class="card warn"><h3>Bajo stock</h3><div class="num">{{ lowStock() }}</div></div>
+  <div class="card"><h3>Ingresos</h3><div class="num">{{ revenue() | currency:'USD' }}</div></div>
+  <div class="card"><h3>Beneficio</h3><div class="num">{{ profit() | currency:'USD' }}</div></div>
+</div>
+<p class="hint">* Datos de muestra. Conecta tu backend para métricas reales.</p>

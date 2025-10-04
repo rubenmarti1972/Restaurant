@@ -1,0 +1,32 @@
+<h1 class="title">Tu pedido</h1>
+
+<div class="cart" *ngIf="cart.lines().length; else empty">
+  <div class="lines">
+    <div class="line" *ngFor="let l of cart.lines()">
+      <div class="left">
+        <div class="name">{{ l.item.name }}</div>
+        <div class="unit">{{ l.item.price | currency:'USD' }} c/u</div>
+      </div>
+      <div class="qty">
+        <button (click)="dec(l.item.id)">−</button>
+        <span>{{ l.qty }}</span>
+        <button (click)="inc(l.item.id)">+</button>
+      </div>
+      <div class="sum">{{ (l.qty * l.item.price) | currency:'USD' }}</div>
+      <button class="del" (click)="remove(l.item.id)">✕</button>
+    </div>
+  </div>
+
+  <div class="totals">
+    <div><span>Subtotal</span><strong>{{ cart.subtotal() | currency:'USD' }}</strong></div>
+    <div><span>Impuestos (10%)</span><strong>{{ cart.taxes() | currency:'USD' }}</strong></div>
+    <div class="total"><span>Total</span><strong>{{ cart.total() | currency:'USD' }}</strong></div>
+
+    <a class="btn-primary" routerLink="/checkout">Proceder al pago</a>
+    <button class="btn-muted" (click)="cart.clear()">Vaciar carrito</button>
+  </div>
+</div>
+
+<ng-template #empty>
+  <p class="empty">Tu carrito está vacío. <a routerLink="/">Ver menú</a></p>
+</ng-template>

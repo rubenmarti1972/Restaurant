@@ -1,0 +1,58 @@
+{
+  "hash": "6db7a774",
+  "configHash": "cdb2179d",
+  "lockfileHash": "3254ac74",
+  "browserHash": "da9e0634",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+common@20.3.0_@angular+core@20.3.0_@angular+compiler@20.3.0_rxjs@7.8.2_zone.js@0.15.1__rxjs@7.8.2/node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "d413e990",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+core@20.3.0_@angular+compiler@20.3.0_rxjs@7.8.2_zone.js@0.15.1/node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "e8119f32",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+forms@20.3.0_@angular+common@20.3.0_@angular+core@20.3.0_@angular+compiler@20._e417cc362d90329521bc4928aa8a1f60/node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "92f15e69",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+platform-browser@20.3.0_@angular+common@20.3.0_@angular+core@20.3.0_@angular+c_5fbc16676ff905c9961469d7e16e15aa/node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "327cf798",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+router@20.3.0_@angular+common@20.3.0_@angular+core@20.3.0_@angular+compiler@20_a58436faccfd7446c7d8efd9323cb7eb/node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "4a8e609d",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/.pnpm/zone.js@0.15.1/node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "1280cece",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-D2FIWHCB": {
+      "file": "chunk-D2FIWHCB.js"
+    },
+    "chunk-BMC7FMWO": {
+      "file": "chunk-BMC7FMWO.js"
+    },
+    "chunk-FF4KQK5G": {
+      "file": "chunk-FF4KQK5G.js"
+    },
+    "chunk-TJFVSI2U": {
+      "file": "chunk-TJFVSI2U.js"
+    }
+  }
+}

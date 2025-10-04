@@ -1,0 +1,6 @@
+.cards{ display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); }
+.card{ background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px; box-shadow:0 4px 12px rgba(0,0,0,.06) }
+.card h3{ margin:0 0 6px; color: var(--headline); }
+.num{ font-size: 26px; font-weight: 900; }
+.card.warn{ background: #fff3f1; border-color: #ffd4cc; }
+.hint{ opacity:.7; margin-top: 10px; }

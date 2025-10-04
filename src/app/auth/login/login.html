@@ -1,0 +1,20 @@
+<section class="login">
+  <div class="card">
+    <h1>Acceso administrativo</h1>
+    <p class="muted">Solo personal autorizado</p>
+
+    <form (ngSubmit)="submit()" class="form" autocomplete="off">
+      <label>Usuario
+        <input type="text" [(ngModel)]="username" name="username" placeholder="admin o admin@doncachapa.com" required>
+      </label>
+      <label>Contraseña
+        <input type="password" [(ngModel)]="password" name="password" placeholder="••••••••" required>
+      </label>
+      <button type="submit" class="btn brand">Entrar</button>
+      <a routerLink="/" class="btn ghost">Volver</a>
+      <div class="error" *ngIf="error">{{ error }}</div>
+    </form>
+
+    <div class="demo">Demo: <code>admin / admin123</code> o <code>invitado / 1234</code></div>
+  </div>
+</section>
